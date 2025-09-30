@@ -1,0 +1,18 @@
+{
+  "height": 2,
+	"id": "c4701d0bfd7179e1db6e33e947e6c718bbc4a1ae927300cd1e3bda91a930cba5",
+  "transactions": [{
+    "id": "tx2",
+    "inputs": [{
+      "txId": "tx1",
+      "index": 0
+    }],
+    "outputs": [{
+      "address": "addr2",
+      "value": 4
+    },{
+      "address": "addr3",
+      "value": 6
+    }]
+  }]
+}

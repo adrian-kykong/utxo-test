@@ -1,0 +1,12 @@
+{
+  "height": 1,
+	"id": "d1582b9e2cac15e170c39ef2e85855ffd7e6a820550a8ca16a2f016d366503dc",
+  "transactions": [{
+    "id": "tx1",
+    "inputs": [],
+    "outputs": [{
+      "address": "addr1",
+      "value": 10
+    }]
+  }]
+}
